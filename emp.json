@@ -1,0 +1,12 @@
+[
+  {"emp_id": 1, "name": "Ayesha Khan", "dept_id": 101, "sales": 85000, "region": "North", "active": true},
+  {"emp_id": 2, "name": "Ravi Sharma", "dept_id": 102, "sales": 62000, "region": "South", "active": true},
+  {"emp_id": 3, "name": "Priya Nair", "dept_id": 101, "sales": 91000, "region": "North", "active": false},
+  {"emp_id": 4, "name": "Tom Wilson", "dept_id": 103, "sales": 47000, "region": "East", "active": true},
+  {"emp_id": 5, "name": "Sara Lin", "dept_id": 102, "sales": 73000, "region": "South", "active": true},
+  {"emp_id": 6, "name": "Mehul Patel", "dept_id": 103, "sales": 38000, "region": "West", "active": false},
+  {"emp_id": 7, "name": "Nina Roy", "dept_id": 101, "sales": 99000, "region": "North", "active": true},
+  {"emp_id": 8, "name": "James O'Brien", "dept_id": 102, "sales": 55000, "region": "East", "active": true},
+  {"emp_id": 9, "name": "Fatima Sheikh", "dept_id": 103, "sales": 61000, "region": "West", "active": true},
+  {"emp_id": 10, "name": "Arjun Das", "dept_id": 101, "sales": 43000, "region": "South", "active": false}
+]
